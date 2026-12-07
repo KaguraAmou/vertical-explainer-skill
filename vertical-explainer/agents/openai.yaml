@@ -1,0 +1,6 @@
+interface:
+  display_name: "竖屏科普视频"
+  short_description: "用中文配音制作竖屏分镜、同步字幕和科普短片"
+  default_prompt: "Use $vertical-explainer with my narration and script to prepare a 9:16 explainer with synced captions."
+policy:
+  allow_implicit_invocation: true
